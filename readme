@@ -1,0 +1,20 @@
+# Task Manager API
+
+A simple REST API built with Flask and SQLite for managing tasks.
+
+## Features
+- Create tasks
+- Read all tasks
+- Update tasks
+- Delete tasks
+
+## Technologies
+- Python
+- Flask
+- Flask-SQLAlchemy
+- SQLite
+
+## Run
+```bash
+pip install -r requirements.txt
+python app.py
